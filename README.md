@@ -1,5 +1,7 @@
 # Credit Risk Modeling: Loan Default Prediction
 
+**Live app:** https://credit-risk-nhimpine.streamlit.app/
+
 An end-to-end machine learning system that estimates the probability that a credit-card client will default next month, with explainable predictions and an interactive **Streamlit** dashboard.
 
 > Built during my Data Science internship at Codec Technologies.
