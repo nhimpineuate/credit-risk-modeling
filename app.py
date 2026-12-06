@@ -61,6 +61,8 @@ metrics, curves, scored = get_reports(_MTIME)
 meta, model = bundle["meta"], bundle["model"]
 cutoffs, threshold = meta["risk_cutoffs"], meta["threshold"]
 
+
+### Streamlit ###
 # ------------------------------------------------------------------------------- #
 st.sidebar.title("💳 Credit Risk")
 page = st.sidebar.radio("Navigate", PAGES, key="page")
