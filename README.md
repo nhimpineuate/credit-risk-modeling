@@ -97,11 +97,18 @@ Batch file format: the UCI columns (`LIMIT_BAL, SEX, EDUCATION, MARRIAGE, AGE, P
 ```
 credit-risk-modeling/
 ├── app.py                  # Streamlit application
-├── requirements.txt
-├── data/raw/               # put the UCI dataset here (git-ignored)
-├── models/best_model.joblib
+├── requirements.txt        # pinned library versions
+├── README.md
+├── .gitignore
+├── images/                 # app screenshots used in this README
+├── data/
+│   ├── raw/                # UCI dataset goes here (git-ignored)
+│   └── processed/          # optional cleaned data (git-ignored)
+├── models/
+│   └── best_model.joblib   # trained, calibrated model used by the app
 ├── reports/                # metrics, curves, scored test set, plots
 └── src/
+    ├── config.py           # paths and settings
     ├── data_processing.py  # loading, cleaning, validation, splitting
     ├── feature_engineering.py
     ├── models.py           # pipelines, model zoo, calibrated model
