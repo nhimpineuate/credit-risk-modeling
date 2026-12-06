@@ -40,6 +40,12 @@ UCI dataset -> cleaning -> feature engineering -> encode/scale -> [SMOTE] -> mod
 - **Honest explanations.** A plain-English reason (e.g. "High credit utilization") is only shown when the applicant's actual value supports it.
 - **SMOTE** is used for one variant only and applied only while fitting, never to validation/test data.
 
+## Screenshots
+
+![Dashboard](images/dashboard.png)
+![Assessment](images/assessment.png)
+![SHAP](images/shap.png)
+
 ## Results
 
 | Model | ROC-AUC | PR-AUC | Precision | Recall | F1 |
