@@ -55,10 +55,10 @@ UCI dataset -> cleaning -> feature engineering -> encode/scale -> [SMOTE] -> mod
 ![Confusion matrix and calibration](reports/confusion_calibration.png)
 
 Key takeaways:
-XGBoost was selected by validation ROC-AUC. On the test set, the calibrated model reached ROC-AUC 0.780 and PR-AUC 0.549, against a 0.22 default-rate baseline.
-At the chosen threshold it catches 58.7% of defaulters, and 50.6% of its flags are real defaults.
-SMOTE gave no gain over class weighting (ROC-AUC 0.754 vs 0.755).
-The simple, explainable Logistic Regression is only about 0.025 ROC-AUC behind the best model.
+- XGBoost was selected by validation ROC-AUC. On the test set, the calibrated model reached ROC-AUC 0.780 and PR-AUC 0.549, against a 0.22 default-rate baseline.
+- At the chosen threshold it catches 58.7% of defaulters, and 50.6% of its flags are real defaults.
+- SMOTE gave no gain over class weighting (ROC-AUC 0.754 vs 0.755).
+- The simple, explainable Logistic Regression is only about 0.025 ROC-AUC behind the best model.
 
 ## Run it
 
